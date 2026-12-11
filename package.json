@@ -9,7 +9,7 @@
   "devDependencies": {
     "axe-core": "4.14.0",
     "esbuild": "0.28.2",
-    "fflate": "0.8.3",
+    "fflate": "0.8.4",
     "playwright": "1.65.1"
   },
   "scripts": {
